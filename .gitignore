@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user/
+
+r-library/
+*.Rcheck/
+*.tar.gz
+
+question_4_tlg/.cache/

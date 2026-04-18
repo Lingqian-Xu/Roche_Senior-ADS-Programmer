@@ -1,0 +1,16 @@
+Package: descriptiveStats
+Title: Descriptive Statistics Helper Functions
+Version: 0.1.0
+Authors@R: person("Lingqian", "Xu", email = "lingqian.xu@example.com", role = c("aut", "cre"))
+Author: Lingqian Xu [aut, cre]
+Maintainer: Lingqian Xu <lingqian.xu@example.com>
+Description: Provides small, well-documented helper functions for common
+    descriptive statistics, including mean, median, mode, quartiles, and
+    interquartile range.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
